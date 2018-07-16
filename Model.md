@@ -117,6 +117,6 @@ App\Models\Entity\User Object
 )
 ~~~
 
-4. 只做一个简单的模型缓存
+4. 一个简单的模型缓存
 
 [EntityCache](https://github.com/limingxinleo/swoft-entity-cache)
