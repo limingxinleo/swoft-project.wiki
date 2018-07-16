@@ -1,1 +1,3 @@
-# Sidebar
+- [首页](https://github.com/limingxinleo/swoft-project/wiki)
+- [目录结构](https://github.com/limingxinleo/swoft-project/wiki/Struct)
+- [MVC](https://github.com/limingxinleo/swoft-project/wiki/MVC)
