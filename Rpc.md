@@ -218,6 +218,15 @@ class DemoServicePoolConfig extends ServicePoolConfig
 }
 ~~~
 
+RPC调用时，我们只需要将接口注入进来即可
+~~~
+/**
+ * @Reference(name="demo", fallback="demoFallback")
+ * @var DemoServiceInterface
+ */
+private $demoService;
+~~~
+
 3. 服务注册与发现
 
 当我们配置好第三方服务注册中心，并开启自动注册，服务提供方就可以把自身提供的服务注册到服务中心里。
