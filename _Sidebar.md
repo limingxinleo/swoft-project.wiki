@@ -4,3 +4,4 @@
 - [模型](https://github.com/limingxinleo/swoft-project/wiki/Model)
 - [RPC](https://github.com/limingxinleo/swoft-project/wiki/Rpc)
 - [注意事项](https://github.com/limingxinleo/swoft-project/wiki/Tip)
+- [推荐扩展](https://github.com/limingxinleo/swoft-project/wiki/Recommend)
